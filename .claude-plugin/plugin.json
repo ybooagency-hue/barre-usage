@@ -1,0 +1,1 @@
+{ "name": "barre-usage", "version": "0.1.0", "description": "Barre au-dessus du message : contexte de la session, coût estimé, limite 5h et semaine", "types": "./types/index.d.ts" }

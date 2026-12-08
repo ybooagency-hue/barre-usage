@@ -1,0 +1,5 @@
+{
+  "name": "yboo-mods",
+  "owner": { "name": "ybooagency-hue" },
+  "plugins": [{ "name": "barre-usage", "source": "./" }]
+}
